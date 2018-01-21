@@ -19,11 +19,14 @@ This sprint was very successful since every user story was completed in due time
 ## Sprint #2
 
 ### Sprint goal
-123
+The main goals allowed to this sprint was inserir novos pacientes no sistema através de qualquer médico cadastrado no sistema e tornar possível ver, editar e gerir toda essa informação. Outro objetivo foi implementar a procura por parte dos médico por qualquer paciente cadastrado no sistema. 
+Para além disto foi aplicar a interface final, muito mais complexa e apropriada aos requisitos da aplicação.
 ### Sprint planning
-
+Em primeiro lugar optou-se por adaptar a nova interface de maneira a trabalharmos em algo mais parecido com o aspeto final. Depois foi começar a desenvolver o algoritmo que permitisse inserir um novo paciente no sistema, seguindo-se a possibilidade de gerir toda a informação do paciente e por fim a procura de pacientes
 ### Done User Stories
-
+Os user stories não foram toddos cumpridos mas no entanto foram cumpridos a pesquisa por parte dos médicos de pacientes, inserir novos pacientes e gerir a informação.
 ### Sprint Retrospective
-
+Tivemos mais problemas neste sprint do que no primeiro, surgiram mais dificuldades e o grau de exigência foi mais elevado. A complexidade foi maior, devido à comunicação tcp/ip e à nossa necessidade de enviar e receber bastante informação no sentido cliente->servidor e servidor->cliente. Foi preciso mais tempo para tentar cumprir os objetivos propostos no inicio do sprint.
+Não foi possível concluir tudo o que foi planeado mas uma grande parte foi concluida com sucesso.
 ### Sprint Review
+Foi um sprint mais exigente e apesar de não finalizarmos uma pequena parte dos objetivo foi desempenhado com sucesso
