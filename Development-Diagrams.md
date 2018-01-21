@@ -9,7 +9,7 @@
 
 ![](https://lh3.googleusercontent.com/khTLu61Vy7BZ8iQNKdFcJ5dXfqErgqkEJFxu8mp7k0RdH7rgKvnc7q76CxtrcrUYjrTl-IFiT9b6O1zkEUX5=w1385-h801)
 
-### Class Diagram
+### Class Diagram (Including Package Diagram)
 
 Client app:
 ![](https://lh3.googleusercontent.com/Z0AWvXsc-pmiXQbVs68313pOq-DkXuDAnOpbw578STl7r3WJbKLyTTI2i-NH5t-udDZ-s4qh345siSi5jyB0=w1385-h801)
