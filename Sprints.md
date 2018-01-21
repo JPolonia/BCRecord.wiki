@@ -25,8 +25,9 @@ Along with this it was to apply the final graphic user interface, more complex a
 ### Sprint planning
 In first place, it was opted to adapt the new interface so we can work on something more like the final product. Then, start to develop the algorithm that would allow to insert a new patient into the system, followed by the possibility of manage all the information of the patient and finally the search of patients.
 
+### User Stories
 Not all user stories were done but however medics can now search and add patients and manage their information.
-Os user stories não foram toddos cumpridos mas no entanto foram cumpridos a pesquisa por parte dos médicos de pacientes, inserir novos pacientes e gerir a informação.
+
 ### Sprint Retrospective
 Tivemos mais problemas neste sprint do que no primeiro, surgiram mais dificuldades e o grau de exigência foi mais elevado. A complexidade foi maior, devido à comunicação tcp/ip e à nossa necessidade de enviar e receber bastante informação no sentido cliente->servidor e servidor->cliente. Foi preciso mais tempo para tentar cumprir os objetivos propostos no inicio do sprint.
 Não foi possível concluir tudo o que foi planeado mas uma grande parte foi concluida com sucesso.
