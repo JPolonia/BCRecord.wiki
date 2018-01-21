@@ -2,14 +2,18 @@
 ## Sprint #1
 
 ### Sprint goal
+In this Sprint the goal was to make the basic funcionalities: database connections and tcp socket connections between client and server.
 
 ### Sprint planning
+The tasks were spread among the group members: two would take care of the database connection and two others would make the sockets.
 
 ### Done User Stories
+All user stories of this sprint were completed, like users logins and registrations.
 
 ### Sprint Retrospective
 
 ### Sprint Review
+This sprint was very successful since every user story was completed in due time.
 
 ## Sprint #2
 
