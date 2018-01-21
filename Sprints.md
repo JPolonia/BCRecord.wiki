@@ -19,8 +19,9 @@ This sprint was very successful since every user story was completed in due time
 ## Sprint #2
 
 ### Sprint goal
-The main goals allowed to this sprint was inserir novos pacientes no sistema através de qualquer médico cadastrado no sistema e tornar possível ver, editar e gerir toda essa informação. Outro objetivo foi implementar a procura por parte dos médico por qualquer paciente cadastrado no sistema. 
-Para além disto foi aplicar a interface final, muito mais complexa e apropriada aos requisitos da aplicação.
+The main goals allowed to this sprint was to insert new patient in the system through any registed medic and make it possible to see, edit and manage all this information. Another goal was to implment the search of any patient in the system by the medic.
+Along with this it was to apply the final graphic user interface, more complex and appropriate to the requirement of the application.
+
 ### Sprint planning
 Em primeiro lugar optou-se por adaptar a nova interface de maneira a trabalharmos em algo mais parecido com o aspeto final. Depois foi começar a desenvolver o algoritmo que permitisse inserir um novo paciente no sistema, seguindo-se a possibilidade de gerir toda a informação do paciente e por fim a procura de pacientes
 ### Done User Stories
