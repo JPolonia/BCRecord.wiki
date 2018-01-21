@@ -11,6 +11,7 @@ The tasks were spread among the group members: two would take care of the databa
 All user stories of this sprint were completed, like users logins and registrations.
 
 ### Sprint Retrospective
+The connection between a client and a server through TCP sockets was what seemed to be the most challanging task, since it required more time and effort but it was sucessfully implemented.
 
 ### Sprint Review
 This sprint was very successful since every user story was completed in due time.
