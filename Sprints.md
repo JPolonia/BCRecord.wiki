@@ -32,5 +32,4 @@ Not all user stories were done but however medics can now search and add patient
 We've had more trouble in this sprint than the first one, it occured more difficulties and the level of requeriment was harder. The complexity was higher, since the information has grown it require to adapt the client and servir connection to exchange objects. It was required more time to follow the initial goals of the sprint. 
 
 ### Sprint Review
-Foi um sprint mais exigente e apesar de não finalizarmos uma pequena parte dos objetivo foi desempenhado com sucesso
-This sprint was more demanding and although we haven't finished some part of the objectives, we're happy with the results
+This sprint was more demanding and although we haven't finished some part of the objectives, we're happy with the results.
