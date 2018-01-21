@@ -23,6 +23,7 @@ The main goals allowed to this sprint was to insert new patient in the system th
 Along with this it was to apply the final graphic user interface, more complex and appropriate to the requirement of the application.
 
 ### Sprint planning
+In first place, it was opted to adapt the new interface so we can work on something more like the final product. Then, start to develop the algorithm that would allow to insert a new patient into the system, followed by the possibility of manage all the information of the patient and finally the search of patients.
 Em primeiro lugar optou-se por adaptar a nova interface de maneira a trabalharmos em algo mais parecido com o aspeto final. Depois foi começar a desenvolver o algoritmo que permitisse inserir um novo paciente no sistema, seguindo-se a possibilidade de gerir toda a informação do paciente e por fim a procura de pacientes
 ### Done User Stories
 Os user stories não foram toddos cumpridos mas no entanto foram cumpridos a pesquisa por parte dos médicos de pacientes, inserir novos pacientes e gerir a informação.
