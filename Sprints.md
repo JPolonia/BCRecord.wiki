@@ -2,7 +2,7 @@
 ## Sprint #1
 
 ### Sprint goal
-In this Sprint the goal was to make the basic funcionalities: database connections and tcp socket connections between client and server.
+In this Sprint the goal was to make the fundamental funcionalities for this client-server application: database connections and tcp socket connections between client and server.
 
 ### Sprint planning
 The tasks were spread among the group members: two would take care of the database connection and two others would make the sockets.
