@@ -7,7 +7,7 @@
 
 ### Deployment Diagram
 
-![](https://lh3.googleusercontent.com/khTLu61Vy7BZ8iQNKdFcJ5dXfqErgqkEJFxu8mp7k0RdH7rgKvnc7q76CxtrcrUYjrTl-IFiT9b6O1zkEUX5=w1385-h801)
+![](https://lh6.googleusercontent.com/pbVjBo5lDdjft_ozz0uMf-OJSidzfsDWgO4ZKeFPS6Go1u5BePlveHv6kNdkMIw7VCivgsybD_rbBjpcw9me=w1440-h794-rw)
 
 ### Class Diagram (Including Package Diagram)
 
