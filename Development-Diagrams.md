@@ -2,7 +2,7 @@
 
 ### Component Diagram
 
-![](https://lh4.googleusercontent.com/aWS32w2lFcBx-CT0sd8M9BxkCo1l8-mMLX2E1T68BPOGXittGyoqYK6NaRyFdbhy_1yZbEsKq_vDCE97LE8lvA=w1385-h801)
+![](https://lh6.googleusercontent.com/r2uaVp3gZve5KGJELZHi31G7xISIxXbcsPzUZFDFJJoIRpAa1_OK5sC4npQi9tLljtimB475-n_fWBJriXVQlw=w1440-h794-rw)
 
 
 ### Deployment Diagram
@@ -12,7 +12,7 @@
 ### Class Diagram (Including Package Diagram)
 
 Client app:
-![](https://lh3.googleusercontent.com/Z0AWvXsc-pmiXQbVs68313pOq-DkXuDAnOpbw578STl7r3WJbKLyTTI2i-NH5t-udDZ-s4qh345siSi5jyB0=w1385-h801)
+![](https://lh5.googleusercontent.com/srScntKvB5wwgHDfy7E5F46V4DDzS1dbmBKf6ispHJebRW56gcb_F-dF9kVtCCVsaawh_gySeDkDbDSb00O0=w1440-h794-rw)
 
 Server app:
-![](https://lh5.googleusercontent.com/1pZIS35Sk_FMRghny8ePojEZFBeMv6qz4kDH_dfRmtrRFksPoNlEYboBe4h5pDB7C6oXXNz522etv5RneBdP=w1385-h801)
+![](https://lh3.googleusercontent.com/e9hV-1EJzCEtQNlFa-tfpmigCksixESSBq7rCJQ6lAU_XaRsBwFnWaqLRbLiOM54wpHwMcAs3FAmqE1w6MLa=w1440-h794-rw)
