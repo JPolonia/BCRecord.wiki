@@ -1,8 +1,8 @@
 Mockup da Janela de Login - User Story 1,5
-![Login](https://lh4.googleusercontent.com/XlztirLnEob769LOjHHwVMng-8l0gTvY9oxQ0GHPnsyy3fqYEIad7gKdAEo4I5AcCppFfG1_TD6w05mEep5R=w1920-h915)
+![Login](https://lh4.googleusercontent.com/1U8wNctm-5j8P_6ZyrBS_RmRN8_qsuHpsC-IrTQEDkMm_B8QBk5kDtQ38M-K1pkF0Djx4s8ZLEHB9a1kjCft=w1440-h794-rw)
 
 Mockups da Interface do Medico - User Story 6,7,8
-![Cirurgia](https://lh4.googleusercontent.com/-bEO7hxZl9YtARqRM7cU_LyZDm_V9d6drVw2XyfWPqdQcyr8hQxlccWwS6ZE2Ud1FArzsOh4n9jEwalu4fRd=w1920-h915)
-![Imagem](https://lh4.googleusercontent.com/69YN50XTJSwN6FEFXFrLniYjBQrOfZzf5ShWiAuyxoR6ibTbg229awnijb16CFVB_N5G_OnaSBJEUBJgdTFS=w1920-h915)
-![Localizacao](https://lh3.googleusercontent.com/tBJ9ZmE97mkT3GdTbzBN05wPmzZocXYpsJ1RiO488NGJGTdAvwJ_5fbymcZ8iEkuQaCPHbM4ZBlN8ENugAqM=w1920-h915)
-![Biopsia](https://lh5.googleusercontent.com/0ecPwWYcwJoJ4EcxsYQ8XI5y0-jD_exp6JQXcEH9ieVOi8HAAPkmjwNzdB30CPbuq6S_L4PO4m_zipV9Gttk=w1920-h915)
+![Cirurgia](https://lh5.googleusercontent.com/maNiepWZ7yBM_Spx-JjsygXlBmME_pCBE0u-G_gT2aBm91i3qODxBaGvqDLGFZ7GheXLvFnBQDHHuoXccH46=w1440-h794-rw)
+![Imagem](https://lh4.googleusercontent.com/pC4Mvcz3Y9H3e-uG8i5BqI1eaA-fWbKy7f2VzO6M4TUAQBMGGAsJzr55lRh0Ghom89qWtEgJ1M2gLNORd5rF=w1440-h794-rw)
+![Localizacao](https://lh6.googleusercontent.com/olN_POPthbzGam8BxadqPMOEYH8LanrCG9JqdG_XV_WgtLlMQlR_P_Vv26D4Qh0A-trjVGq9K4UvSh093tnt=w1440-h794-rw)
+![Biopsia](https://lh5.googleusercontent.com/JKrHq-z9Z4tJg2MblQ6YWuE4GfKYedak8y2WelYIbuNxwdIPRwChTSnkEKk8hNaGw7CfhZJ0swHt3AXl6GQ2=w1440-h794-rw)
