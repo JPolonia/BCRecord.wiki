@@ -3,7 +3,7 @@
 These are the main guidelines on what to expect from the BCRecord application.
 First you must log in with your account and if you aren’t registered yet, you need to register first and then log in.
 
-![]![](https://i.imgur.com/byLp2AR.png)
+![](https://i.imgur.com/byLp2AR.png)
  
 If you are a medic and you want to register one patient, you have to fill several fields, as shown in the image above. Once completed, you must choose a username and password so that patient can log in with them.
 
